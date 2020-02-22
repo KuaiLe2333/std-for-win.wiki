@@ -26,3 +26,8 @@ windows下载下图文件夹后点击exe文件安装即可，
 置换std目录的std.std,
 使用stdInstaller-Windows-x86_64.exe安装
 
+#
+支持本地文件播放，网络路径文件播放，及任意可播放文件
+支持视频播放应有的各种配置
+#
+
